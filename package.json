@@ -1,0 +1,1 @@
+{"description":"Scene-Locked: The Milo Animation Formula — a 30-scene-locked prompt formula for AI animation video of Milo the Orange Cat and the Rain Lantern.","license":"MIT","main":"main.ts","name":"milo-animation-formula","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
